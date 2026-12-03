@@ -25,7 +25,8 @@ The current Goals are __120 Challenge Points__, or __Skullstorm__.
 
 ## Requirements to Play
 - [Inscryption](https://store.steampowered.com/app/1092790/Inscryption/)
-
+  - This AP assumes you have everything unlocked in Kaycee's Mod
+  - You can use an 100% save or external tools like [R2modman](https://r2modman.com/download-latest/) to Auto-Unlock Everything
 - Archipelago (Website)
 - Archipelago (Launcher)
 - Archipelago (Manual Client)
